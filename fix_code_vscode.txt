@@ -1,0 +1,4 @@
+to fix the problem of openning a file with vscode  from terminal in  linux  just  run those  commands.
+
+1 ->  echo "alias code='flatpak run com.visualstudio.code'" >> ~/.zshrc
+2 ->  source ~/.zshrc
